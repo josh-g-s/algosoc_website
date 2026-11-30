@@ -1,0 +1,218 @@
+---
+/**
+ * Algothon 2026/27 details. Code-owned for now (see CLAUDE.md, No Hardcoded
+ * Content exception): the committee supplied this copy as a finished page and
+ * the dates are provisional. Rendered in place of the Sanity recap for the
+ * 2026 edition.
+ */
+const applyHref =
+  "mailto:algo.trade@imperial.ac.uk?subject=Algothon%202026%E2%80%9327%3A%20register%20interest";
+
+const facts = [
+  { label: "Dates (provisional)", value: "5 to 7 March 2027" },
+  { label: "Venue", value: "Imperial, South Kensington" },
+  { label: "Attendees", value: "450" },
+];
+
+const pillars = [
+  { n: "01", title: "Learn", body: "Get hands-on with quantitative finance by doing it, not reading about it." },
+  { n: "02", title: "Get hired", body: "Meet the firms, attend their talks and interview on site." },
+  { n: "03", title: "Open the door", body: "Widening access to quant careers for women and under-represented students." },
+];
+
+const extras = [
+  { big: "5", title: "Side challenges", body: "Shorter problems alongside the main tracks: brainteasers, fair-price estimation, news and sentiment trading." },
+  { big: "2h", title: "Women in Trading workshop", body: "A dedicated two-hour session with industry practitioners." },
+  { big: "3", title: "Days of recruiting", body: "Firm stands every day, talks, networking and on-site interviews." },
+];
+
+const days = [
+  { date: "Fri 5 March", name: "Day 1", items: ["Opening ceremony", "Keynotes", "Main tracks launch", "Side challenges open", "Firm stands"] },
+  { date: "Sat 6 March", name: "Day 2", items: ["Main tracks continue", "Workshops and talks", "Women in Trading workshop", "Firm stands"] },
+  { date: "Sun 7 March", name: "Day 3", items: ["Final submissions", "On-site interviews", "Judging", "Closing ceremony and prizes"] },
+];
+
+const history = [
+  { year: "2025", who: "Man Group, IMC", text: "Side challenge from Jump Trading. 750+ applications, 200+ attendees." },
+  { year: "2024", who: "Qube RT", text: "Portfolio allocation challenge. 750 applicants, 250 attendees." },
+  { year: "2023", who: "Five challenges", text: "250 participants and 100+ teams over 24 and 48 hours." },
+  { year: "2021", who: "Aspect Capital", text: "Fully virtual edition." },
+  { year: "2019", who: "BlackRock", text: "Around 250 students from across Europe, from nearly 1,000 applications." },
+  { year: "2018", who: "BlackRock", text: "The first Algothon." },
+];
+
+const photos = [
+  { src: "/images/algothon/g-2024-room.jpg", w: 612, h: 461, alt: "Algothon 2024, participants at work in a large hall" },
+  { src: "/images/algothon/g-2019-d.jpg", w: 409, h: 273, alt: "Algothon 2019 talk" },
+  { src: "/images/algothon/g-2019-b.jpg", w: 394, h: 263, alt: "Algothon 2019 participants" },
+];
+
+const faq = [
+  { q: "Who can apply?", a: "Students interested in trading, quantitative research and technology, from any university." },
+  { q: "How are participants selected?", a: "By CV screening. Last year we had 750+ applications, so apply early." },
+  { q: "Do I have to pick a track?", a: "Yes. You choose one main track and compete in it for all three days. Side challenges are open to everyone alongside it." },
+  { q: "What are the prizes?", a: "Each main track has a grand prize, and side challenges have their own. Sponsors and prizes are announced soon." },
+  { q: "Where is it?", a: "Imperial College London, South Kensington Campus. Dates are tentatively 5 to 7 March 2027." },
+];
+
+const label = "text-xs font-semibold uppercase tracking-wider text-brand-accent";
+---
+
+<div class="mt-8 space-y-14">
+  {/* Headline facts */}
+  <div>
+    <p class="text-xl sm:text-2xl font-semibold text-brand-foreground max-w-3xl">
+      Europe's largest quantitative finance hackathon, and the largest edition
+      ever.
+    </p>
+    <dl class="mt-6 grid gap-4 sm:grid-cols-3">
+      {facts.map((f) => (
+        <div class="rounded-xl bg-black/20 p-4">
+          <dt class="text-xs text-brand-foreground-muted">{f.label}</dt>
+          <dd class="mt-1 text-lg font-bold text-brand-foreground">{f.value}</dd>
+        </div>
+      ))}
+    </dl>
+    <div class="mt-6 flex flex-wrap items-center gap-4">
+      <a
+        href="#algothon-apply"
+        class="inline-block rounded-lg bg-brand-accent px-5 py-2.5 text-sm font-semibold text-brand-primary hover:opacity-90 transition-opacity"
+      >
+        Register interest
+      </a>
+      <span class="text-sm text-brand-foreground-muted">Sponsors and prizes to be announced.</span>
+    </div>
+  </div>
+
+  {/* About */}
+  <section>
+    <h3 class={label}>About</h3>
+    <p class="mt-3 text-lg text-brand-foreground max-w-3xl">
+      Three days of building trading strategies on simulated markets, set by
+      leading firms, at Imperial College London. Co-hosted by the Algorithmic
+      Trading Society and Women in Trading. More than double last year's size.
+    </p>
+    <div class="mt-6 grid gap-4 md:grid-cols-3">
+      {pillars.map((p) => (
+        <div class="rounded-xl bg-black/20 p-5">
+          <span class="text-xs text-brand-foreground-muted">{p.n}</span>
+          <h4 class="mt-1 text-lg font-semibold text-brand-foreground">{p.title}</h4>
+          <p class="mt-2 text-brand-foreground-muted">{p.body}</p>
+        </div>
+      ))}
+    </div>
+  </section>
+
+  {/* Format */}
+  <section>
+    <h3 class={label}>Format</h3>
+    <p class="mt-3 text-lg text-brand-foreground max-w-3xl">
+      Pick a track and compete for three days. Three main tracks, each run by a
+      title partner. You choose one and compete in it across all three days,
+      with its own leaderboard and grand prize. Tracks are announced soon.
+    </p>
+    <div class="mt-6 grid gap-4 md:grid-cols-3">
+      {extras.map((e) => (
+        <div class="rounded-xl bg-black/20 p-5">
+          <div class="text-3xl font-bold text-brand-accent">{e.big}</div>
+          <h4 class="mt-1 text-lg font-semibold text-brand-foreground">{e.title}</h4>
+          <p class="mt-2 text-brand-foreground-muted">{e.body}</p>
+        </div>
+      ))}
+    </div>
+  </section>
+
+  {/* Schedule */}
+  <section>
+    <h3 class={label}>Schedule</h3>
+    <p class="mt-3 text-brand-foreground-muted">Provisional. Times are confirmed closer to the event.</p>
+    <div class="mt-4 divide-y divide-white/10 border-y border-white/10">
+      {days.map((d) => (
+        <div class="grid gap-3 py-5 sm:grid-cols-[10rem_1fr]">
+          <div>
+            <div class="text-xs text-brand-foreground-muted">{d.date}</div>
+            <div class="text-lg font-bold text-brand-foreground">{d.name}</div>
+          </div>
+          <ul class="grid gap-x-6 gap-y-1 text-brand-foreground sm:grid-cols-2">
+            {d.items.map((i) => <li>{i}</li>)}
+          </ul>
+        </div>
+      ))}
+    </div>
+  </section>
+
+  {/* History */}
+  <section>
+    <h3 class={label}>Since 2018: past editions</h3>
+    <p class="mt-3 text-brand-foreground-muted max-w-3xl">
+      From a single-firm hackathon to Europe's largest student quant competition.
+    </p>
+    <div class="mt-4 divide-y divide-white/10 border-y border-white/10">
+      {history.map((h) => (
+        <div class="grid gap-1 py-4 sm:grid-cols-[5rem_12rem_1fr] sm:gap-4">
+          <span class="font-bold text-brand-accent">{h.year}</span>
+          <span class="text-sm font-semibold uppercase tracking-wide text-brand-foreground">{h.who}</span>
+          <p class="text-brand-foreground-muted">{h.text}</p>
+        </div>
+      ))}
+    </div>
+    <div class="mt-6 grid gap-4 sm:grid-cols-3">
+      {photos.map((p) => (
+        <img
+          src={p.src}
+          alt={p.alt}
+          width={p.w}
+          height={p.h}
+          loading="lazy"
+          class="h-48 w-full rounded-xl object-cover"
+        />
+      ))}
+    </div>
+    <p class="mt-4 text-brand-foreground-muted">
+      Past participants came from Oxford, Cambridge, Imperial, UCL, King's,
+      Warwick, LSE, UPenn and more.
+    </p>
+  </section>
+
+  {/* Team: link, do not duplicate the committee page */}
+  <section>
+    <h3 class={label}>Team</h3>
+    <p class="mt-3 text-brand-foreground max-w-3xl">
+      The AlgoSoc and Women in Trading committees run Algothon end to end, from
+      the trading infrastructure to the closing ceremony.
+      <a href="/about/committee" class="text-brand-accent hover:underline">Meet the committee</a>.
+    </p>
+  </section>
+
+  {/* FAQ */}
+  <section>
+    <h3 class={label}>FAQ</h3>
+    <div class="mt-4 divide-y divide-white/10 border-y border-white/10">
+      {faq.map((f) => (
+        <details class="group py-4">
+          <summary class="flex cursor-pointer list-none items-center justify-between gap-4 font-semibold text-brand-foreground">
+            {f.q}
+            <span class="text-brand-accent transition-transform group-open:rotate-45" aria-hidden="true">+</span>
+          </summary>
+          <p class="mt-2 text-brand-foreground-muted max-w-3xl">{f.a}</p>
+        </details>
+      ))}
+    </div>
+  </section>
+
+  {/* Apply */}
+  <section id="algothon-apply" class="scroll-mt-24 rounded-xl bg-black/20 p-6 sm:p-8">
+    <h3 class={label}>Applications</h3>
+    <h4 class="mt-2 text-2xl font-bold text-brand-foreground">See you in March.</h4>
+    <p class="mt-2 text-brand-foreground-muted max-w-2xl">
+      Applications open soon. Register your interest and we'll send you the link
+      as soon as it's live.
+    </p>
+    <a
+      href={applyHref}
+      class="mt-4 inline-block rounded-lg bg-brand-accent px-5 py-2.5 text-sm font-semibold text-brand-primary hover:opacity-90 transition-opacity"
+    >
+      Register interest
+    </a>
+  </section>
+</div>
