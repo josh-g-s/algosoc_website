@@ -57,10 +57,14 @@ body[data-theme="wit"] {
   --color-brand-accent: #D5DCC8;
   --color-brand-highlight: #D5DCC8;
   --color-brand-muted: #7F8F79;
+  --color-brand-foreground-muted: rgba(255, 255, 255, 0.94);
 }
 /* Sage button text (green) is 4.05:1: use white fill (5.7:1) for the header CTA on /wit */
 body[data-theme="wit"] header a.bg-brand-accent {
   background: #fff;
+}
+body[data-theme="wit"] header a.bg-brand-accent:hover {
+  background: rgba(255, 255, 255, 0.85);
 }
 
 /* Self-hosted fonts (latin and latin-ext subsets, variable, SIL OFL 1.1, licences in public/fonts). */
