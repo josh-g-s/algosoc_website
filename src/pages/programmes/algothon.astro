@@ -1,6 +1,7 @@
 ---
 import BaseLayout from "@/layouts/BaseLayout.astro";
 import SponsorLogo from "@/components/content/SponsorLogo.astro";
+import AlgothonUpcoming from "@/components/content/AlgothonUpcoming.astro";
 import { client } from "@/lib/sanity";
 import { toHTML } from "@portabletext/to-html";
 
@@ -83,6 +84,8 @@ const emptyState = page?.emptyState ?? "Details for upcoming Algothon editions w
           {editions.map((edition) => {
             const sponsorCount = edition.sponsors?.length ?? 0;
             const recapHtml = edition.recap ? toHTML(edition.recap) : "";
+            // The 2026/27 edition shows the code-owned details until it has photos in Sanity.
+            const showUpcoming = edition.year === 2026 && !(edition.images && edition.images.length > 0);
 
             return (
               <section
@@ -165,8 +168,10 @@ const emptyState = page?.emptyState ?? "Details for upcoming Algothon editions w
                   </div>
                 )}
 
+                {showUpcoming && <AlgothonUpcoming />}
+
                 {/* Recap */}
-                {recapHtml && (
+                {recapHtml && !showUpcoming && (
                   <div
                     class="mt-6 prose prose-invert prose-lg max-w-none prose-li:text-brand-foreground prose-p:text-brand-foreground"
                     set:html={recapHtml}
