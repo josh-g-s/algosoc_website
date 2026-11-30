@@ -3,6 +3,7 @@ import BaseLayout from "@/layouts/BaseLayout.astro";
 import SponsorLogo from "@/components/content/SponsorLogo.astro";
 import AlgothonUpcoming from "@/components/content/AlgothonUpcoming.astro";
 import { client } from "@/lib/sanity";
+import { getContactEmail } from "@/lib/contactEmail";
 import { toHTML } from "@portabletext/to-html";
 
 type AlgothonSponsor = {
@@ -26,6 +27,8 @@ type AlgothonEdition = {
   }>;
   sponsors?: AlgothonSponsor[];
 };
+
+const contactEmail = await getContactEmail();
 
 const [editions, page] = await Promise.all([
   client.fetch<AlgothonEdition[]>(
@@ -168,7 +171,7 @@ const emptyState = page?.emptyState ?? "Details for upcoming Algothon editions w
                   </div>
                 )}
 
-                {showUpcoming && <AlgothonUpcoming />}
+                {showUpcoming && <AlgothonUpcoming contactEmail={contactEmail} />}
 
                 {/* Recap */}
                 {recapHtml && !showUpcoming && (
