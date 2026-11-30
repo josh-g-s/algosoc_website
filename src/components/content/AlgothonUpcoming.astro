@@ -6,7 +6,10 @@
  * 2026 edition.
  */
 const { contactEmail } = Astro.props as { contactEmail: string };
-const applyHref = `mailto:${contactEmail}?subject=${encodeURIComponent("Algothon 2026\u201327: register interest")}`;
+const imperialForm = "https://forms.cloud.microsoft/e/JbZGtA4NWr";
+const otherForm =
+  "https://docs.google.com/forms/d/e/1FAIpQLSdHz9GdkR8IuURGiepjwGJBe7mxFlDrjauMq_02jLx7D0xDsA/viewform";
+const contactHref = `mailto:${contactEmail}`;
 
 const facts = [
   { label: "Dates (provisional)", value: "5 to 7 March 2027" },
@@ -78,7 +81,7 @@ const label = "text-xs font-semibold uppercase tracking-wider text-brand-accent"
         href="#algothon-apply"
         class="inline-block rounded-lg bg-brand-accent px-5 py-2.5 text-sm font-semibold text-brand-primary hover:opacity-90 transition-opacity"
       >
-        Register interest
+        Apply now
       </a>
       <span class="text-sm text-brand-foreground-muted">Sponsors and prizes to be announced.</span>
     </div>
@@ -205,14 +208,24 @@ const label = "text-xs font-semibold uppercase tracking-wider text-brand-accent"
     <h3 class={label}>Applications</h3>
     <h4 class="mt-2 text-2xl font-bold text-brand-foreground">See you in March.</h4>
     <p class="mt-2 text-brand-foreground-muted max-w-2xl">
-      Applications open soon. Register your interest and we'll send you the link
-      as soon as it's live.
+      Applications are open. Use the form for your university.
     </p>
-    <a
-      href={applyHref}
-      class="mt-4 inline-block rounded-lg bg-brand-accent px-5 py-2.5 text-sm font-semibold text-brand-primary hover:opacity-90 transition-opacity"
-    >
-      Register interest
-    </a>
+    <div class="mt-4 flex flex-wrap gap-3">
+      <a
+        href={imperialForm}
+        class="inline-block rounded-lg bg-brand-accent px-5 py-2.5 text-sm font-semibold text-brand-primary hover:opacity-90 transition-opacity"
+      >
+        Apply: Imperial students
+      </a>
+      <a
+        href={otherForm}
+        class="inline-block rounded-lg bg-brand-accent px-5 py-2.5 text-sm font-semibold text-brand-primary hover:opacity-90 transition-opacity"
+      >
+        Apply: other universities
+      </a>
+    </div>
+    <p class="mt-4 text-sm text-brand-foreground-muted">
+      Questions? <a href={contactHref} class="text-brand-accent hover:underline">Email the society</a>.
+    </p>
   </section>
 </div>
