@@ -10,6 +10,7 @@
 
 - [ ] Get AWS account access from current Head of Tech (unverified, ask the society; deploy runs use repo secrets, which does not show the account was handed over)
 - [ ] Get brand colours, logos and font guidelines from Heads of Marketing (brand.md exists and colours are applied; logo and font files unverified, ask the society)
+- [x] Restyle whole site to the Algothon design pack (30 Nov 2026, draft PR): purple #331496, Inter Tight and JetBrains Mono self-hosted, square corners, white buttons; /wit keeps its own palette (#D5DCC8, #7F8F79, #287447) via body[data-theme="wit"]. Pre-restyle snapshot: branch backup-pre-restyle-2026-11-30. Open: contrast on category pills and wit buttons; Head checks Safari/Edge
 - [x] Set up GitHub repo (it is public, josh-g-s/algosoc_website, not private as first planned)
 - [x] Set up AWS hosting: S3 bucket `algosoc-website` + CloudFront `E33QZJV3IBVAJ8` (private bucket via OAC, eu-west-2)
 - [ ] Set up remaining AWS infrastructure: RDS PostgreSQL, SES (unverified, ask the society; nothing in the repo uses either yet)

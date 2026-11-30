@@ -86,7 +86,7 @@ const eventsJsonLd = events.map((e) => ({
             <div class="bg-white/5 border border-white/10 rounded-xl p-6 hover:shadow-md transition-shadow">
               <div class="flex-1">
                 <span
-                  class={`inline-block px-2.5 py-0.5 text-xs font-medium rounded-full ${
+ class={`inline-block px-2.5 py-0.5 text-xs font-medium ${
                     eventCategoryColours[category] || "bg-white/10 text-brand-foreground"
                   }`}
                 >
@@ -124,7 +124,7 @@ const eventsJsonLd = events.map((e) => ({
                     href={e.rsvpUrl}
                     target="_blank"
                     rel="noopener noreferrer"
-                    class="inline-block px-4 py-2 text-sm font-medium bg-brand-accent text-brand-primary rounded-lg hover:bg-amber-400 transition-colors"
+                    class="inline-block px-4 py-2 text-sm font-medium bg-brand-accent text-brand-primary rounded-lg hover:bg-white/85 transition-colors"
                   >
                     RSVP
                   </a>

@@ -151,7 +151,7 @@ const organizationJsonLd = {
         <div class="mt-8 flex flex-wrap gap-4">
           <a
             href={copy.heroPrimaryCtaUrl}
-            class="px-6 py-3 text-sm font-semibold bg-brand-accent text-brand-primary rounded-lg hover:bg-amber-400 transition-colors btn-glow"
+            class="px-6 py-3 text-sm font-semibold bg-brand-accent text-brand-primary rounded-lg hover:bg-white/85 transition-colors"
           >
             {copy.heroPrimaryCtaLabel}
           </a>
@@ -245,7 +245,7 @@ const organizationJsonLd = {
                 </div>
                 <div class="flex-1 min-w-0">
                   <div class="text-sm font-medium text-brand-foreground truncate">{e.title}</div>
-                  <span class="inline-block mt-0.5 px-2 py-0.5 text-xs font-medium bg-white/10 text-brand-foreground rounded-full">
+ <span class="inline-block mt-0.5 px-2 py-0.5 text-xs font-medium bg-white/10 text-brand-foreground ">
                     {e.category}
                   </span>
                 </div>
@@ -295,7 +295,7 @@ const organizationJsonLd = {
         To join the mailing list, email us at
         <a
           href={`mailto:${contactEmail}?subject=${encodeURIComponent("Join the AlgoSoc mailing list")}`}
-          class="font-semibold text-brand-accent underline underline-offset-4 hover:text-amber-400"
+          class="font-semibold text-brand-accent underline underline-offset-4 hover:text-white/80"
         >{contactEmail}</a>
         and we will add you.
       </p>
