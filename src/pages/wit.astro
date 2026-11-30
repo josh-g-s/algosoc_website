@@ -49,7 +49,7 @@ const leadershipEmpty = page?.leadershipEmpty ?? "ICWiT committee members will b
 >
   <div class="bg-brand-primary">
     <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-16">
-      <h1 class="text-3xl sm:text-4xl font-bold text-brand-foreground">
+      <h1 class="text-3xl sm:text-4xl font-bold text-brand-accent">
         {heading}
       </h1>
       <p class="mt-4 text-lg text-brand-foreground-muted max-w-3xl leading-relaxed">
@@ -66,11 +66,11 @@ const leadershipEmpty = page?.leadershipEmpty ?? "ICWiT committee members will b
       </a>
 
       <div class="mt-12 grid grid-cols-1 sm:grid-cols-2 gap-6">
-        <div class="bg-brand-highlight/10 border border-brand-highlight/20 rounded-xl p-6 text-center">
+        <div class="bg-brand-wit-mid/30 border border-brand-wit-sage/40 rounded-xl p-6 text-center">
           <div class="text-3xl font-bold text-brand-foreground">{stats.witMembers}</div>
           <div class="text-sm text-brand-foreground-muted mt-1">Members</div>
         </div>
-        <div class="bg-brand-highlight/10 border border-brand-highlight/20 rounded-xl p-6 text-center">
+        <div class="bg-brand-wit-mid/30 border border-brand-wit-sage/40 rounded-xl p-6 text-center">
           <div class="text-3xl font-bold text-brand-foreground">{stats.witEvents}</div>
           <div class="text-sm text-brand-foreground-muted mt-1">Campus Events</div>
         </div>
@@ -81,7 +81,7 @@ const leadershipEmpty = page?.leadershipEmpty ?? "ICWiT committee members will b
       </h2>
       <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
         {events.map((e) => (
-          <div class="bg-white/5 border border-white/10 rounded-xl p-5 hover:shadow-md transition-shadow">
+          <div class="bg-brand-wit-mid/30 border border-white/10 rounded-xl p-5 hover:shadow-md transition-shadow">
             <h3 class="font-semibold text-brand-foreground">{e.title}</h3>
             <p class="mt-1 text-sm text-brand-foreground-muted">{e.description}</p>
           </div>

@@ -64,11 +64,11 @@ const fullTitle = title.includes("AlgoSoc") ? title : `${title} | AlgoSoc`;
     <link rel="alternate" type="application/rss+xml" title="AlgoSoc RSS Feed" href="/rss.xml" />
 
     <!-- Fonts -->
-    <link rel="preload" href="/fonts/albert-sans-v4-latin.woff2" as="font" type="font/woff2" crossorigin />
-    <link rel="preload" href="/fonts/archivo-v25-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/fonts/inter-tight-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/fonts/jetbrains-mono-latin.woff2" as="font" type="font/woff2" crossorigin />
     <ClientRouter />
   </head>
-  <body class="min-h-full flex flex-col bg-brand-primary text-brand-foreground">
+  <body class="min-h-full flex flex-col bg-brand-primary text-brand-foreground" data-theme={Astro.url.pathname.replace(/\/$/, "") === "/wit" ? "wit" : undefined}>
     <a href="#main" class="skip-link">Skip to main content</a>
     <Header transition:persist />
     <main id="main" class="flex-1">

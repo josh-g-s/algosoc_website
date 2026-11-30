@@ -58,7 +58,7 @@ const faq = [
   { q: "Where is it?", a: "Imperial College London, South Kensington Campus. Dates are tentatively 5 to 7 March 2027." },
 ];
 
-const label = "text-xs font-semibold uppercase tracking-wider text-brand-accent";
+const label = "text-xs font-semibold font-mono label text-brand-accent";
 ---
 
 <div class="mt-8 space-y-14">
@@ -154,7 +154,7 @@ const label = "text-xs font-semibold uppercase tracking-wider text-brand-accent"
       {history.map((h) => (
         <div class="grid gap-1 py-4 sm:grid-cols-[5rem_12rem_1fr] sm:gap-4">
           <span class="font-bold text-brand-accent">{h.year}</span>
-          <span class="text-sm font-semibold uppercase tracking-wide text-brand-foreground">{h.who}</span>
+          <span class="text-sm font-semibold font-mono label text-brand-foreground">{h.who}</span>
           <p class="text-brand-foreground-muted">{h.text}</p>
         </div>
       ))}
@@ -167,7 +167,7 @@ const label = "text-xs font-semibold uppercase tracking-wider text-brand-accent"
           width={p.w}
           height={p.h}
           loading="lazy"
-          class="h-48 w-full rounded-xl object-cover"
+          class="photo h-48 w-full object-cover"
         />
       ))}
     </div>
