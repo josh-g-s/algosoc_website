@@ -5,13 +5,13 @@
  * the dates are provisional. Rendered in place of the Sanity recap for the
  * 2026 edition.
  */
-const applyHref =
-  "mailto:algo.trade@imperial.ac.uk?subject=Algothon%202026%E2%80%9327%3A%20register%20interest";
+const { contactEmail } = Astro.props as { contactEmail: string };
+const applyHref = `mailto:${contactEmail}?subject=${encodeURIComponent("Algothon 2026\u201327: register interest")}`;
 
 const facts = [
   { label: "Dates (provisional)", value: "5 to 7 March 2027" },
   { label: "Venue", value: "Imperial, South Kensington" },
-  { label: "Attendees", value: "450" },
+  { label: "Expected attendees", value: "450" },
 ];
 
 const pillars = [
@@ -190,7 +190,7 @@ const label = "text-xs font-semibold uppercase tracking-wider text-brand-accent"
     <div class="mt-4 divide-y divide-white/10 border-y border-white/10">
       {faq.map((f) => (
         <details class="group py-4">
-          <summary class="flex cursor-pointer list-none items-center justify-between gap-4 font-semibold text-brand-foreground">
+          <summary class="flex cursor-pointer list-none [&::-webkit-details-marker]:hidden items-center justify-between gap-4 font-semibold text-brand-foreground">
             {f.q}
             <span class="text-brand-accent transition-transform group-open:rotate-45" aria-hidden="true">+</span>
           </summary>
