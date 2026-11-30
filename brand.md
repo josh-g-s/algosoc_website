@@ -20,7 +20,7 @@ The whole site follows the Algothon design pack: deep purple, white ink, square 
 | `brand-accent` | `#FFFFFF` | Buttons, labels, links |
 | `brand-highlight` | `#FFFFFF` | Data highlights |
 | `brand-surface` | `#2C1185` | Section backgrounds |
-| `brand-muted` | white at 50% | Tertiary text |
+| `brand-muted` | white at 50% | Tertiary text, not for small text (4.07:1 on purple) |
 | `brand-foreground` | `#FFFFFF` | Primary text |
 | `brand-foreground-muted` | white at 72% | Secondary text |
 
@@ -44,7 +44,7 @@ White on `#331496` is 12.5:1. Corners are square: `--radius-*` tokens are 0 (`ro
 | `brand-wit-sage` | `#D5DCC8` | Accent: headings, buttons, borders |
 | `brand-wit-mid` | `#7F8F79` | Card fills (at 30%) |
 
-White stays as the neutral text colour. Contrast: white on green 5.7:1; green on sage 4.05:1 (below 4.5 AA for small text, used for the buttons; a palette limit); mid on green 1.7:1 (fills only, never text).
+White stays as the neutral text colour; on /wit secondary text is white at 94% (4.5:1 or better on green and on the mid/30 cards). Contrast: white on green 5.7:1; green on sage 4.05:1 (below 4.5 AA for small text, used for the buttons; a palette limit); mid on green 1.7:1 (fills only, never text).
 
 ## Typography
 
