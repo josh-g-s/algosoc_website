@@ -80,7 +80,7 @@ const colourGroups: { title: string; swatches: Swatch[] }[] = [
                   style={`background-color: ${s.hex}`}
                 >
                   <span
-                    class={`text-xs font-mono font-medium ${isLight(s.hex) ? "text-brand-foreground" : "text-brand-foreground"}`}
+                    class={`text-xs font-mono font-medium ${isLight(s.hex) ? "text-brand-primary" : "text-brand-foreground"}`}
                   >
                     {s.hex}
                   </span>
@@ -106,10 +106,10 @@ const colourGroups: { title: string; swatches: Swatch[] }[] = [
           <div class="flex items-baseline justify-between gap-4">
             <h3 class="text-lg font-semibold text-brand-foreground">Display</h3>
             <code class="text-xs bg-white/10 px-2 py-1 rounded text-brand-foreground">
-              Archivo
+              Inter Tight
             </code>
           </div>
-          <p class="text-sm text-brand-foreground-muted mt-1">Headings (h1, h2). Loaded via Google Fonts.</p>
+          <p class="text-sm text-brand-foreground-muted mt-1">Headings (h1, h2). Self-hosted.</p>
           <div class="mt-4 text-2xl" style="font-family: var(--font-display)">
             The quick brown fox jumps over the lazy dog
           </div>
@@ -119,10 +119,10 @@ const colourGroups: { title: string; swatches: Swatch[] }[] = [
           <div class="flex items-baseline justify-between gap-4">
             <h3 class="text-lg font-semibold text-brand-foreground">Sans</h3>
             <code class="text-xs bg-white/10 px-2 py-1 rounded text-brand-foreground">
-              Albert Sans
+              Inter Tight
             </code>
           </div>
-          <p class="text-sm text-brand-foreground-muted mt-1">Body text and UI elements. Loaded via Google Fonts.</p>
+          <p class="text-sm text-brand-foreground-muted mt-1">Body text and UI elements. Self-hosted.</p>
           <div class="mt-4 text-2xl">
             The quick brown fox jumps over the lazy dog
           </div>
@@ -156,9 +156,9 @@ const colourGroups: { title: string; swatches: Swatch[] }[] = [
       <h3 class="text-lg font-semibold text-brand-foreground mt-8 mb-4">Buttons</h3>
       <div class="flex flex-wrap gap-3">
         <button class="px-6 py-3 text-sm font-semibold bg-brand-primary text-brand-foreground rounded-lg">Primary</button>
-        <button class="px-6 py-3 text-sm font-semibold bg-brand-accent text-brand-primary rounded-lg">CTA / Gold</button>
+        <button class="px-6 py-3 text-sm font-semibold bg-brand-accent text-brand-primary rounded-lg">CTA</button>
         <button class="px-6 py-3 text-sm font-semibold border border-white/10 text-brand-foreground rounded-lg">Secondary</button>
-        <button class="px-6 py-3 text-sm font-semibold bg-brand-highlight text-white rounded-lg">Success</button>
+        <button class="px-6 py-3 text-sm font-semibold bg-brand-highlight text-brand-primary rounded-lg">Highlight</button>
       </div>
 
       <h3 class="text-lg font-semibold text-brand-foreground mt-8 mb-4">Cards</h3>

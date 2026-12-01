@@ -83,7 +83,7 @@ const articleJsonLd = {
 
       <div class="flex items-center gap-3 mb-4 flex-wrap">
         <span
- class={`px-2.5 py-0.5 text-xs font-medium ${
+          class={`px-2.5 py-0.5 text-xs font-medium ${
             blogCategoryColours[category] || "bg-white/10 text-brand-foreground"
           }`}
         >
@@ -106,7 +106,7 @@ const articleJsonLd = {
       {post.tags?.length ? (
         <div class="mt-4 flex flex-wrap gap-2">
           {post.tags.map((t) => (
- <span class="px-2 py-0.5 text-[11px] font-mono label bg-white/10 text-brand-foreground">
+            <span class="px-2 py-0.5 text-[11px] font-mono label bg-white/10 text-brand-foreground">
               {t}
             </span>
           ))}

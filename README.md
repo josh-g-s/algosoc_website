@@ -13,7 +13,7 @@ Astro + Sanity CMS rebuild of the AlgoSoc website. Static output hosted on S3 + 
 | Framework | Astro 6 (static output), TypeScript strict |
 | Styling | Tailwind CSS 4 |
 | CMS | Sanity (hosted Studio at icats.sanity.studio) |
-| Fonts | Archivo (headings), Albert Sans (body) |
+| Fonts | Inter Tight (text), JetBrains Mono (labels) |
 | Hosting | AWS S3 + CloudFront (private bucket via OAC) |
 | CI/CD | GitHub Actions (build + deploy on content change) |
 
